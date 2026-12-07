@@ -1,0 +1,554 @@
+/* RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #2563eb;
+}
+
+/* CONTAINER ADMIN */
+.admin-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* NAVBAR SEBELAH KIRI */
+.navbar {
+    width: 230px;
+    flex-shrink: 0;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 25px 20px;
+}
+
+/* LOGO ADMIN */
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #ffffff;
+    margin-bottom: 25px;
+}
+
+/* MENU NAVIGASI */
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nav-link {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 12px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #ffffff;
+    color: #2563eb;
+}
+
+/* TOMBOL LOGOUT */
+.btn-logout {
+    width: 100%;
+    padding: 12px;
+    background-color: #ffffff;
+    color: #2563eb;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+/* BAGIAN KANAN ADMIN */
+.admin-main {
+    flex: 1;
+    min-width: 0;
+}
+
+/* HEADER ADMIN */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border-bottom: 1px solid #2563eb;
+}
+
+.admin-header h2 {
+    font-size: 25px;
+}
+
+.admin-header p {
+    font-size: 16px;
+}
+
+/* KONTEN ADMIN */
+.admin-content {
+    padding: 30px;
+}
+
+/* WELCOME BOX */
+.welcome-box {
+    background-color: #ffffff;
+    border: 1px solid #2563eb;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.welcome-box h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.welcome-box p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* CONTAINER DASHBOARD */
+.dashboard-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* CARD DASHBOARD */
+.dashboard-card {
+    background-color: #ffffff;
+    border: 1px solid #2563eb;
+    border-radius: 10px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.dashboard-card h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.dashboard-card h1 {
+    font-size: 40px;
+    color: #2563eb;
+}
+
+/* =========================
+   ADMIN GALLERY
+========================= */
+
+.gallery-admin {
+    width: 100%;
+}
+
+.gallery-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.gallery-header h2 {
+    font-size: 25px;
+    color: #2563eb;
+}
+
+.gallery-action {
+    display: flex;
+    gap: 10px;
+}
+
+/* BUTTON TAMBAH DAN PDF */
+
+.btn-tambah,
+.btn-pdf {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 10px 18px;
+    border: 1px solid #2563eb;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-tambah:hover,
+.btn-pdf:hover {
+    background-color: #ffffff;
+    color: #2563eb;
+}
+
+/* TABEL GALLERY */
+
+.gallery-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #2563eb;
+    background-color: #ffffff;
+}
+
+.gallery-table th,
+.gallery-table td {
+    border: 1px solid #2563eb;
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 14px;
+}
+
+.gallery-table th {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.gallery-table td {
+    color: #2563eb;
+    line-height: 1.6;
+}
+
+/* GAMBAR PRODUK */
+
+.gambar-produk {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+/* BUTTON EDIT DAN HAPUS */
+
+.table-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-edit,
+.btn-hapus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 75px;
+    height: 35px;
+    border: 1px solid #2563eb;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.btn-edit {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.btn-hapus {
+    background-color: #ffffff;
+    color: #2563eb;
+}
+
+.btn-edit:hover {
+    background-color: #ffffff;
+    color: #2563eb;
+}
+
+.btn-hapus:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+/* PAGINATION */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.page-link {
+    padding: 10px 18px;
+    border: 1px solid #2563eb;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.page-link:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+/* =========================
+   FORM GALLERY
+========================= */
+
+.form-gallery {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #2563eb;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.form-gallery h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #2563eb;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #2563eb;
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: #2563eb;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #2563eb;
+    opacity: 0.6;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input[type="file"]::file-selector-button {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: 1px solid #2563eb;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.form-error {
+    display: block;
+    font-size: 13px;
+    margin-top: 8px;
+    color: #2563eb;
+}
+
+/* BUTTON SIMPAN DAN KEMBALI */
+
+.form-action {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.btn-simpan,
+.btn-kembali {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 40px;
+    border: 1px solid #2563eb;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.btn-simpan {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.btn-kembali {
+    background-color: #ffffff;
+    color: #2563eb;
+}
+
+.btn-simpan:hover {
+    background-color: #ffffff;
+    color: #2563eb;
+}
+
+.btn-kembali:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+/* NOTIFIKASI BERHASIL */
+
+.alert-success {
+    background-color: #ffffff;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* GAMBAR EDIT GALLERY */
+
+.gambar-edit {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border: 1px solid #2563eb;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: #ffffff;
+}
+
+.gambar-info {
+    display: block;
+    font-size: 13px;
+    color: #2563eb;
+    margin-top: 8px;
+}
+
+.table-action form {
+    margin: 0;
+    padding: 0;
+}
+
+/* PROFILE ADMIN */
+
+.profile-admin {
+    width: 100%;
+}
+
+.profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.profile-header h2 {
+    font-size: 25px;
+    color: #2563eb;
+}
+
+/* TOMBOL EDIT PROFILE */
+
+.btn-edit-profile {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 10px 18px;
+    border: 1px solid #2563eb;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-edit-profile:hover {
+    background-color: #ffffff;
+    color: #2563eb;
+}
+
+/* TABEL PROFILE */
+
+.profile-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.profile-table th,
+.profile-table td {
+    border: 1px solid #2563eb;
+    padding: 18px;
+    text-align: left;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.profile-table th {
+    width: 25%;
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.profile-table td {
+    background-color: #ffffff;
+    color: #2563eb;
+}
+
+/* FORM EDIT PROFILE */
+
+.form-profile {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #2563eb;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.form-profile h2 {
+    font-size: 25px;
+    color: #2563eb;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #2563eb;
+}
+
+.btn-tambah,
+.btn-pdf {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 10px 18px;
+    border: 1px solid #2563eb;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-tambah:hover,
+.btn-pdf:hover {
+    background-color: #ffffff;
+    color: #2563eb;
+}
